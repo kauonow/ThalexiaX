@@ -16,7 +16,7 @@ O conselho dos Bastionarcas: o regente [[notes/npcs/Globais/Bastionarcas/Cassian
 ## O que se Diz
 
 > [!note] Pouco se sabe
-> Os critérios da Triagem não são públicos.
+> Os critérios da Triagem não são públicos. Dizem que quem tem marcas de corrupção não passa.
 
 > [!note] Pouco se sabe
 > Poucos sabem como a Triagem realmente funciona.

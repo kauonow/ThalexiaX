@@ -21,7 +21,7 @@ A magia é comum. Povos diferentes a usam de maneiras diferentes, as vezes inclu
 ## Quem Ensina
 
 > [!info] Amplamente aceito
-> A magia é ensinada nas academias dos [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]], e os [[notes/factions/Facções/Bastionarcas/Bastionarcas\|Bastionarcas]] controlam essa formação.
+> A magia é ensinada nas academias dos [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]], e os [[notes/factions/Facções/Bastionarcas/Bastionarcas\|Bastionarcas]] controlam essa formação. Nas terras bastionarcas, só conjura quem tem licença das academias.
 
 > [!info] Amplamente aceito
 > Também há quem aprenda em lugares isolados, de outras formas, como magias de tribos passadas por gerações.

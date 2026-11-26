@@ -13,6 +13,7 @@
 ## Marcos
 
 - O grupo sobe de nível por **marcos**. Quando o grupo atinge um marco, **todos já tiveram vivências práticas suficientes** para subir.
+- A campanha **começa no nível 5**.
 - O ouro **não é experiência**: a experiência são os marcos.
 - O marco **libera** a subida. Cada jogador precisa **treinar** antes de subir.
 

@@ -11,6 +11,8 @@
 > Existem meios de magia que usam os astros e as estrelas, a astrologia.
 
 > [!info] Amplamente aceito
+> Nas terras dos [[notes/factions/Facções/Bastionarcas/Bastionarcas\|Bastionarcas]] ela é regulada.
+>
 > É malvista, regulada ou proibida em alguns lugares, pelo poder das profecias, dos rituais e da loucura de quem a pratica.
 
 > [!question] Rumor

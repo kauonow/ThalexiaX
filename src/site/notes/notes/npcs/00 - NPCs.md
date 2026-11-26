@@ -29,7 +29,7 @@ Quase o mundo todo conhece. Separados por facção.
 |---|---|---|---|
 | [[notes/npcs/Globais/Limiatrofes/Aizal Kleeck\|Aizal Kleeck]] | Clériga da Luz, líder dos Liminantes | [[notes/factions/Facções/Limiatrofes/Subfacções/Liminantes (subfacção)/Liminantes (subfacção)\|Liminantes (subfacção)]] | [[notes/locations/Regiões/Ter'sen-Ly/Ter'sen-Ly\|Ter'sen-Ly]] |
 | [[notes/npcs/Globais/Limiatrofes/Eldamar Sadida\|Eldamar Sadida]] | Druida de Sarut, líder dos Sadidas | [[notes/factions/Facções/Limiatrofes/Subfacções/Sadidas (subfacção)/Sadidas (subfacção)\|Sadidas (subfacção)]] | [[notes/locations/Regiões/Lumina/Cidades/Garten/Garten\|Garten]] |
-| [[notes/npcs/Globais/Limiatrofes/Salorin Tiessonor\|Salorin Tiessonor]] | Mago e líder dos Limiatrofes | [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]] | [[notes/locations/Pontos de Interesse/A Torre/A Torre\|A Torre]] |
+| [[notes/npcs/Globais/Limiatrofes/Salorin Tiessonor\|Salorin Tiessonor]] | Mago e conselheiro do rei dos Limiatrofes | [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]] | [[notes/locations/Pontos de Interesse/A Torre/A Torre\|A Torre]] |
 
 ### Escamas da Brasa
 

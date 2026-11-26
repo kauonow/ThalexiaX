@@ -27,7 +27,7 @@ Os **Varredores da Calamidade**, a força de elite dos [[notes/factions/Facçõe
 ## O que Todos Sabem
 
 > [!success] Comprovado
-> Existe uma força de elite dos [[notes/factions/Facções/Bastionarcas/Bastionarcas\|Bastionarcas]] chamada de "Vardac" que só é chamada quando a guarda comum não dá conta. Todo mundo a teme.
+> Existe uma força de elite dos [[notes/factions/Facções/Bastionarcas/Bastionarcas\|Bastionarcas]] chamada de "Vardac" que só é chamada quando a guarda comum não dá conta. Todo mundo a teme. Dizem que recruta na Rinha do Cais, em [[notes/locations/Regiões/Sul do Nhalos/Cidades/Angra do Ferro/Angra do Ferro\|Angra do Ferro]].
 
 > [!info] Amplamente aceito
 > Quando ela chega, a guarda comum recua e o distrito fica sob o comando dela.

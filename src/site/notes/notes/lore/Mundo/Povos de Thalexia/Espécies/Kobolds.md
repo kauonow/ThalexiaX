@@ -11,7 +11,7 @@
 > Existem kobolds, em tribos ou nas margens das cidades.
 
 > [!info] Amplamente aceito
-> Foram colonizados pelos [[notes/lore/Mundo/Povos de Thalexia/Espécies/Draconatos\|Draconatos]]. Na região do vulcão são escravizados, e restam algumas tribos livres.
+> Foram colonizados pelos [[notes/lore/Mundo/Povos de Thalexia/Espécies/Draconatos\|Draconatos]]. Na região do vulcão são escravizados, e restam algumas tribos livres. A escravidão kobold é legal em alguns lugares.
 
 > [!info] Amplamente aceito
 > Fazem o trabalho mais duro e mal pago. Muitos acabam no crime.

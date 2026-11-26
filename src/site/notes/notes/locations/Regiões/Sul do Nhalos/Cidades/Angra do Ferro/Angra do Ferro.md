@@ -29,8 +29,8 @@ Cidade dos Bastionarcas em [[notes/locations/Regiões/Sul do Nhalos/Sul do Nhalo
 
 ## O que se Diz
 
-> [!note] Pouco se sabe
-> Pouco se sabe além disso.
+> [!note] O que se diz
+> Dizem que há companhias de [[notes/deities/Tempus\|Tempus]] na cidade, com uma "Rinha do Cais" onde a [[notes/factions/Facções/Bastionarcas/Grupos Menores/Vardac/Vardac\|Vardac]] recruta.
 
 ## NPCs Aqui
 

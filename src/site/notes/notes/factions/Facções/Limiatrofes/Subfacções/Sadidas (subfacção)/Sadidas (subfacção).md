@@ -22,7 +22,7 @@
 
 ## Quem São
 
-Druidas de [[notes/locations/Regiões/Lumina/Cidades/Garten/Pontos de Interesse/Sarut/Sarut\|Sarut]], em [[notes/locations/Regiões/Lumina/Cidades/Garten/Garten\|Garten]], ligados de certo modo aos [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]]. Seu líder é [[notes/npcs/Globais/Limiatrofes/Eldamar Sadida\|Eldamar Sadida]].
+Druidas de [[notes/locations/Regiões/Lumina/Cidades/Garten/Pontos de Interesse/Sarut/Sarut\|Sarut]], em [[notes/locations/Regiões/Lumina/Cidades/Garten/Garten\|Garten]]. O **Reino Sadida** é a forma política principal dos [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]], e seu rei é [[notes/npcs/Globais/Limiatrofes/Eldamar Sadida\|Eldamar Sadida]].
 
 ## O que Dizem que Querem
 

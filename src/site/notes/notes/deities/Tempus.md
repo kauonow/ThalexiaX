@@ -29,7 +29,7 @@
 ## Devotos e Clero
 
 > [!info] Amplamente aceito
-> Guerreiros, lutadores, mercenários e quem forja armas para a guerra costumam rezar a ele.
+> Guerreiros, lutadores, mercenários e quem forja armas para a guerra costumam rezar a ele. Há companhias de Tempus em [[notes/locations/Regiões/Sul do Nhalos/Cidades/Angra do Ferro/Angra do Ferro\|Angra do Ferro]].
 
 ## Símbolos e Rituais
 

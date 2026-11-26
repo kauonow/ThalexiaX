@@ -21,7 +21,7 @@
 
 ## Descrição
 
-Torre isolada ao sul. É onde vive [[notes/npcs/Globais/Limiatrofes/Salorin Tiessonor\|Salorin Tiessonor]], líder dos [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]].
+Torre isolada ao sul. É onde vive [[notes/npcs/Globais/Limiatrofes/Salorin Tiessonor\|Salorin Tiessonor]], o mago que o rei dos [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]] escuta.
 
 ## Quem Controla
 
