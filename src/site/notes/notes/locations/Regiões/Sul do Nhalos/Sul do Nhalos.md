@@ -35,6 +35,7 @@ Região ao sul do [[notes/locations/Mares/Nhalos/Nhalos\|Nhalos]].
 ## NPCs Aqui
 
 - [[notes/npcs/Regionais/Sul do Nhalos/Ignacio Pérez Salazar\|Ignacio Pérez Salazar]]
+- [[notes/npcs/Regionais/Sul do Nhalos/Nox\|Nox]]
 
 { .block-language-dataview}
 

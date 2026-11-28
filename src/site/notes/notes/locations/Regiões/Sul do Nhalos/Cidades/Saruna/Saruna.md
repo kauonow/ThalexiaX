@@ -29,11 +29,15 @@ Sem controle específico. Os [[notes/factions/Facções/Bastionarcas/Bastionarca
 
 ## O que se Diz
 
-_Pouco se sabe._
+> [!success] Comprovado
+> Um golem de pedra velho, sem um dos braços, protege a cidade.
 
 ## NPCs Aqui
 
+- [[notes/npcs/Locais/Saruna/Barnabé\|Barnabé]]
+- [[notes/npcs/Locais/Saruna/Brígida\|Brígida]]
 - [[notes/npcs/Locais/Saruna/Dorian Vane\|Dorian Vane]]
+- [[notes/npcs/Locais/Saruna/Padre Cassimiro\|Padre Cassimiro]]
 
 { .block-language-dataview}
 

@@ -30,7 +30,7 @@
 ## Aparência
 
 Homem de cabelo loiro-acinzentado, comprido e solto, com um bigode grosso e caído. Tem uma cicatriz comprida que cruza a testa e um dos olhos. Olhar cansado, de olhos azul-acinzentados. Veste um casaco escuro sobre um colete cor de vinho e uma camisa preta de gola alta.
-Ele têm um gancho de um metal amarelado na sua mão esquerda.
+Ele têm um gancho de um metal amarelado na sua mão esquerda. Fica mexendo a língua em volta dos lábios enquanto fala.
 
 ## O que Todos Sabem
 
@@ -39,6 +39,9 @@ Ele têm um gancho de um metal amarelado na sua mão esquerda.
 
 > [!success] Comprovado
 > Compra e vende tudo o que o favorece, sejam produtos ou ações.
+
+> [!success] Comprovado
+> Anda acompanhado do [[notes/npcs/Regionais/Sul do Nhalos/Nox\|Nox]], um forjado.
 
 > [!info] Amplamente aceito
 > Faz parte dos [[notes/factions/Facções/Ganchos de Hierro/Ganchos de Hierro\|Ganchos de Hierro]] e atua como o cobrador deles.

@@ -61,6 +61,7 @@ Regiões conhecem, separados pela região:
 | [[notes/npcs/Regionais/Ilhas de Hierro/Solano, o Muro\|Solano, o Muro]] | Capitão-geral dos Ganchos de Hierro | [[notes/factions/Facções/Ganchos de Hierro/Ganchos de Hierro\|Ganchos de Hierro]] | [[notes/locations/Regiões/Ilhas de Hierro/Ilhas de Hierro\|Ilhas de Hierro]] |
 | [[notes/npcs/Regionais/Florestas do Sudoeste/O Encourado\|O Encourado]] | Canibal procurado das florestas do sudoeste | — | Florestas do sudoeste |
 | [[notes/npcs/Regionais/Sul do Nhalos/Ignacio Pérez Salazar\|Ignacio Pérez Salazar]] | O Cobrador, chefe do crime em parte do sul do Nhalos | [[notes/factions/Facções/Ganchos de Hierro/Ganchos de Hierro\|Ganchos de Hierro]] | [[notes/locations/Regiões/Sul do Nhalos/Sul do Nhalos\|Sul do Nhalos]] |
+| [[notes/npcs/Regionais/Sul do Nhalos/Nox\|Nox]] | Forjado que acompanha o Ignacio | [[notes/factions/Facções/Ganchos de Hierro/Ganchos de Hierro\|Ganchos de Hierro]] | [[notes/locations/Regiões/Sul do Nhalos/Sul do Nhalos\|Sul do Nhalos]] |
 | [[notes/npcs/Regionais/Sul do Nhalos/Grondon, o Sábio Bêbado\|Grondon, o Sábio Bêbado]] | Tortle bêbado que conta histórias nas docas do sul | — | Docas do sul |
 
 ## Locais
@@ -72,6 +73,9 @@ Normalmente são conhecidos por regiões menores e locais, separados pelo local:
 | NPC | Quem é | Facção |
 |---|---|---|
 | [[notes/npcs/Locais/Saruna/Dorian Vane\|Dorian Vane]] | O Turrão | — |
+| [[notes/npcs/Locais/Saruna/Brígida\|Brígida]] | Dona do Anzol Torto | — |
+| [[notes/npcs/Locais/Saruna/Barnabé\|Barnabé]] | Vizinho do Dorian | — |
+| [[notes/npcs/Locais/Saruna/Padre Cassimiro\|Padre Cassimiro]] | Padre de Lathander | — |
 
 ## Como as Pastas Funcionam
 

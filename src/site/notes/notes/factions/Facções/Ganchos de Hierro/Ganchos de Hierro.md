@@ -57,6 +57,7 @@ Depende de quem conta.
 ## Rostos (NPCs)
 
 - [[notes/npcs/Regionais/Sul do Nhalos/Ignacio Pérez Salazar\|Ignacio Pérez Salazar]]
+- [[notes/npcs/Regionais/Sul do Nhalos/Nox\|Nox]]
 - [[notes/npcs/Regionais/Ilhas de Hierro/Solano, o Muro\|Solano, o Muro]]
 
 { .block-language-dataview}
