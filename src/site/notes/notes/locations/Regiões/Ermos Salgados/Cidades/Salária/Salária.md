@@ -21,7 +21,7 @@
 
 ## Descrição
 
-Cidade nos [[notes/locations/Regiões/Ermos Salgados/Ermos Salgados\|Ermos Salgados]].
+Cidade nos [[notes/locations/Regiões/Ermos Salgados/Ermos Salgados\|Ermos Salgados]], **a única cidade-bastião existente**. A entrada não é livre: depende da seleção e autorização dos Bastionarcas, conforme [[notes/lore/Crenças/A Triagem\|A Triagem]]. Os critérios, documentos, exceções e procedimentos de acesso ainda precisam ser detalhados.
 
 ## Quem Controla
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/npcs/globais/bastionarcas/cassian-marenor/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Bastionarcas/Bastionarcas]]","Gender":"Masculino","Race":"[[Human]]","Age":"Idoso","Class":null,"Character-Role":"Regente interino da Grande Muralha","Location":"[[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel]]","NoteIcon":"npc","Cover":"[[attachments/Cassian Marenor.png]]","Scope":"Global","Base":"npcs"}}
+{"dg-publish":true,"permalink":"/notes/npcs/globais/bastionarcas/cassian-marenor/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Bastionarcas/Bastionarcas]]","Gender":"Masculino","Race":"Human","Age":"Idoso","Class":null,"Character-Role":"Regente interino da Grande Muralha","Location":"[[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel]]","NoteIcon":"npc","Cover":"[[attachments/Cassian Marenor.png]]","Scope":"Global","Base":"npcs"}}
 ---
 
 
@@ -15,7 +15,7 @@
 > Home | [[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel\|Grande Muralha de Aurethel]] |
 > Group | [[notes/factions/Facções/Bastionarcas/Bastionarcas\|Bastionarcas]] |
 > Sex | Masculino |
-> Race | [[Human\|Human]] |
+> Race | Human |
 > Age | Idoso |
 > ###### Public Info
 > Type |  Stat |

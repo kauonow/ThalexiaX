@@ -87,3 +87,7 @@ Disputam [[notes/locations/Regiões/Norte do Nhalos/Cidades/Valestra/Valestra\|V
 - [[notes/locations/Regiões/Norte do Nhalos/Cidades/Valestra/Valestra\|Valestra]]
 
 { .block-language-dataview}
+
+## Cidade-bastião
+
+[[notes/locations/Regiões/Ermos Salgados/Cidades/Salária/Salária\|Salária]], nos Ermos Salgados, é a única cidade-bastião existente. Outros territórios bastionarcas não são cidades-bastião. O plural descreve projetos futuros. A entrada em Salária depende de autorização e da Triagem; não é um porto aberto a qualquer viajante.

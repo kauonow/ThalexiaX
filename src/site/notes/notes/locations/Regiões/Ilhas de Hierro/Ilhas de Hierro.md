@@ -21,7 +21,7 @@
 
 ## Descrição
 
-Ilhas entre o [[notes/locations/Regiões/Leste do Nhalos/Cidades/Estreito da Glória/Estreito da Glória\|Estreito da Glória]] e os [[notes/locations/Regiões/Ermos Salgados/Ermos Salgados\|Ermos Salgados]], a sudeste de [[notes/locations/Regiões/Sul do Nhalos/Cidades/Angra do Ferro/Angra do Ferro\|Angra do Ferro]]. Dizem que são o refúgio dos Ganchos de Hierro.
+Ilhas entre o [[notes/locations/Regiões/Leste do Nhalos/Cidades/Estreito da Glória/Estreito da Glória\|Estreito da Glória]] e os [[notes/locations/Regiões/Ermos Salgados/Ermos Salgados\|Ermos Salgados]], a nordeste de [[notes/locations/Regiões/Sul do Nhalos/Cidades/Angra do Ferro/Angra do Ferro\|Angra do Ferro]]. Dizem que são o refúgio dos Ganchos de Hierro.
 
 ## Quem Controla
 

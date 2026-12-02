@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/npcs/globais/limiatrofes/aizal-kleeck/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Limiatrofes/Subfacções/Liminantes (subfacção)/Liminantes (subfacção)]]","Gender":"Feminino","Race":"Aarakocra","Age":null,"Class":"[[Cleric]]","Character-Role":"Clériga da Luz, líder dos Liminantes","Location":"[[notes/locations/Regiões/Ter'sen-Ly/Ter'sen-Ly]]","NoteIcon":"npc","Cover":null,"Scope":"Global","Base":"npcs"}}
+{"dg-publish":true,"permalink":"/notes/npcs/globais/limiatrofes/aizal-kleeck/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Limiatrofes/Subfacções/Liminantes (subfacção)/Liminantes (subfacção)]]","Gender":"Feminino","Race":"Aarakocra","Age":null,"Class":"Cleric","Character-Role":"Clériga da Luz, líder dos Liminantes","Location":"[[notes/locations/Regiões/Ter'sen-Ly/Ter'sen-Ly]]","NoteIcon":"npc","Cover":null,"Scope":"Global","Base":"npcs"}}
 ---
 
 
@@ -20,7 +20,7 @@
 > ###### Public Info
 > Type |  Stat |
 > ---|---|
-> Class | [[Cleric\|Cleric]] |
+> Class | Cleric |
 > Character Role | Clériga da Luz, líder dos Liminantes |
 
 # Aizal Kleeck

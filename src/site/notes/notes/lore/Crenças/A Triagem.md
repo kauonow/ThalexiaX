@@ -7,7 +7,7 @@
 # A Triagem
 
 > [!success] Comprovado
-> Os [[notes/factions/Facções/Bastionarcas/Bastionarcas\|Bastionarcas]] decidem quem entra nas cidades-bastião e quem fica de fora. Isso se chama a **Triagem**.
+> Os [[notes/factions/Facções/Bastionarcas/Bastionarcas\|Bastionarcas]] decidem quem entra em [[notes/locations/Regiões/Ermos Salgados/Cidades/Salária/Salária\|Salária]], a única cidade-bastião atual, e quem fica de fora. Isso se chama a **Triagem**.
 
 ## Quem Decide
 

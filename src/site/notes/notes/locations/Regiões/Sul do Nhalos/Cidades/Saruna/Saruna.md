@@ -21,7 +21,7 @@
 
 ## Descrição
 
-Cidade pequena numa enseada no sudeste do [[notes/locations/Mares/Nhalos/Nhalos\|Nhalos]], entre [[notes/locations/Regiões/Sul do Nhalos/Cidades/Angra do Ferro/Angra do Ferro\|Angra do Ferro]] e [[notes/locations/Regiões/Leste do Nhalos/Cidades/Estreito da Glória/Estreito da Glória\|Estreito da Glória]]. Fica afastada das duas. [[notes/npcs/Locais/Saruna/Dorian Vane\|Dorian Vane]] tinha casa aqui.
+Cidade pequena numa enseada no sudeste do [[notes/locations/Mares/Nhalos/Nhalos\|Nhalos]], entre [[notes/locations/Regiões/Sul do Nhalos/Cidades/Angra do Ferro/Angra do Ferro\|Angra do Ferro]] e [[notes/locations/Regiões/Leste do Nhalos/Cidades/Estreito da Glória/Estreito da Glória\|Estreito da Glória]]. Fica próxima de Angra do Ferro (cerca de 69 km em linha reta pelo mapa). [[notes/npcs/Locais/Saruna/Dorian Vane\|Dorian Vane]] tinha casa aqui.
 
 ## Quem Controla
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/npcs/globais/bastionarcas/eisen-stoinehurr/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Bastionarcas/Subfacções/Argonautas (subfacção)/Argonautas (subfacção)]]","Gender":"Masculino","Race":"[[Dwarf]]","Age":null,"Class":null,"Character-Role":"Anão conselheiro dos Bastionarcas, possui grande influência nos [[Argonautas (subfacção)]]","Location":"[[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel]]","NoteIcon":"npc","Cover":null,"Scope":"Global","Base":"npcs"}}
+{"dg-publish":true,"permalink":"/notes/npcs/globais/bastionarcas/eisen-stoinehurr/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Bastionarcas/Subfacções/Argonautas (subfacção)/Argonautas (subfacção)]]","Gender":"Masculino","Race":"Dwarf","Age":null,"Class":null,"Character-Role":"Anão conselheiro dos Bastionarcas, possui grande influência nos [[Argonautas (subfacção)]]","Location":"[[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel]]","NoteIcon":"npc","Cover":null,"Scope":"Global","Base":"npcs"}}
 ---
 
 
@@ -15,7 +15,7 @@
 > Home | [[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel\|Grande Muralha de Aurethel]] |
 > Group | [[notes/factions/Facções/Bastionarcas/Subfacções/Argonautas (subfacção)/Argonautas (subfacção)\|Argonautas (subfacção)]] |
 > Sex | Masculino |
-> Race | [[Dwarf\|Dwarf]] |
+> Race | Dwarf |
 > Age | `=this.age` |
 > ###### Public Info
 > Type |  Stat |

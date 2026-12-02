@@ -32,7 +32,7 @@ Cada região mostra as cidades e os pontos de interesse que pertencem a ela, com
 | [[notes/locations/Regiões/Sul do Nhalos/Sul do Nhalos\|Sul do Nhalos]] | Região ao sul do Nhalos. | [[notes/locations/Regiões/Sul do Nhalos/Cidades/Saruna/Saruna\|Saruna]], [[notes/locations/Regiões/Sul do Nhalos/Cidades/Angra do Ferro/Angra do Ferro\|Angra do Ferro]] | — |
 | [[notes/locations/Regiões/Leste do Nhalos/Leste do Nhalos\|Leste do Nhalos]] | Região a leste do Nhalos. | [[notes/locations/Regiões/Leste do Nhalos/Cidades/Estreito da Glória/Estreito da Glória\|Estreito da Glória]] | [[notes/locations/Regiões/Leste do Nhalos/Pontos de Interesse/Recife Luminoso/Recife Luminoso\|Recife Luminoso]] |
 | [[notes/locations/Regiões/Norte do Nhalos/Norte do Nhalos\|Norte do Nhalos]] | Região ao norte do Nhalos. | [[notes/locations/Regiões/Norte do Nhalos/Cidades/Valestra/Valestra\|Valestra]] | — |
-| [[notes/locations/Regiões/Ilhas de Hierro/Ilhas de Hierro\|Ilhas de Hierro]] | Ilhas a sudeste de Angra do Ferro. Dizem que são o refúgio dos Ganchos de Hierro. | [[notes/locations/Regiões/Ilhas de Hierro/Cidades/Redenção/Redenção\|Redenção]] | — |
+| [[notes/locations/Regiões/Ilhas de Hierro/Ilhas de Hierro\|Ilhas de Hierro]] | Ilhas a nordeste de Angra do Ferro. Dizem que são o refúgio dos Ganchos de Hierro. | [[notes/locations/Regiões/Ilhas de Hierro/Cidades/Redenção/Redenção\|Redenção]] | — |
 | [[notes/locations/Regiões/Ermos Salgados/Ermos Salgados\|Ermos Salgados]] | Região a leste. | [[notes/locations/Regiões/Ermos Salgados/Cidades/Salária/Salária\|Salária]] | — |
 | [[notes/locations/Regiões/Ermos Salgados do Sul/Ermos Salgados do Sul\|Ermos Salgados do Sul]] | Região ao sul dos Ermos Salgados. | — | — |
 | [[notes/locations/Regiões/Ctheri/Ctheri\|Ctheri]] | Arquipélago no sudeste, pouco visitado. | [[notes/locations/Regiões/Ctheri/Cidades/Abyss'ol/Abyss'ol\|Abyss'ol]] | — |
@@ -60,7 +60,7 @@ Cidades e vilas do mapa. A coluna **Pertence a** diz a região.
 | [[notes/locations/Regiões/Lumina/Cidades/Garten/Garten\|Garten]] | [[notes/locations/Regiões/Lumina/Lumina\|Lumina]] | Cidade dos Limiatrofes, com clima mais feérico. Fica aqui Sarut, a grande árvore. |
 | [[notes/locations/Regiões/Terrasen/Cidades/Crisolignis/Crisolignis\|Crisolignis]] | [[notes/locations/Regiões/Terrasen/Terrasen\|Terrasen]] | Cidade, fortaleza ou posto sobre uma montanha nevada. |
 | [[notes/locations/Regiões/Costa Oca/Cidades/Zênite/Zênite\|Zênite]] | [[notes/locations/Regiões/Costa Oca/Costa Oca\|Costa Oca]] | Cidade na Costa Oca. |
-| [[notes/locations/Regiões/Ermos Salgados/Cidades/Salária/Salária\|Salária]] | [[notes/locations/Regiões/Ermos Salgados/Ermos Salgados\|Ermos Salgados]] | Cidade nos Ermos Salgados. |
+| [[notes/locations/Regiões/Ermos Salgados/Cidades/Salária/Salária\|Salária]] | [[notes/locations/Regiões/Ermos Salgados/Ermos Salgados\|Ermos Salgados]] | Única cidade-bastião; acesso restrito. |
 | [[notes/locations/Regiões/Ctheri/Cidades/Abyss'ol/Abyss'ol\|Abyss'ol]] | [[notes/locations/Regiões/Ctheri/Ctheri\|Ctheri]] | Vila no sudeste, em Ctheri. |
 
 ## Pontos de Interesse

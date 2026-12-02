@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/npcs/globais/limiatrofes/eldamar-sadida/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Limiatrofes/Subfacções/Sadidas (subfacção)/Sadidas (subfacção)]]","Gender":null,"Race":"Satyr","Age":null,"Class":"[[Druid]]","Character-Role":"Druida de Sarut e rei do Reino Sadida","Location":"[[notes/locations/Regiões/Lumina/Cidades/Garten/Garten]]","NoteIcon":"npc","Cover":null,"Scope":"Global","Base":"npcs"}}
+{"dg-publish":true,"permalink":"/notes/npcs/globais/limiatrofes/eldamar-sadida/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Limiatrofes/Subfacções/Sadidas (subfacção)/Sadidas (subfacção)]]","Gender":null,"Race":"Satyr","Age":null,"Class":"Druid","Character-Role":"Druida de Sarut e rei do Reino Sadida","Location":"[[notes/locations/Regiões/Lumina/Cidades/Garten/Garten]]","NoteIcon":"npc","Cover":null,"Scope":"Global","Base":"npcs"}}
 ---
 
 
@@ -20,7 +20,7 @@
 > ###### Public Info
 > Type |  Stat |
 > ---|---|
-> Class | [[Druid\|Druid]] |
+> Class | Druid |
 > Character Role | Druida de Sarut e rei do Reino Sadida |
 
 # Eldamar Sadida

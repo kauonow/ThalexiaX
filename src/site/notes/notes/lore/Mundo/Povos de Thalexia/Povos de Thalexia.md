@@ -9,7 +9,7 @@
 
 ## Quem Vive Aqui
 
-Há muitos povos, mas não todos. Os humanos são numerosos, e as raças comuns do D&D 5e vivem misturadas. [[Human\|Human]], [[Elf\|Elf]], [[Dwarf\|Dwarf]], [[Dragonborn\|Dragonborn]], [[Gnome\|Gnome]], [[Halfling\|Halfling]], [[Half-Elf\|Half-Elf]], [[Half-Orc\|Half-Orc]], [[Tiefling\|Tiefling]] dentre outras...
+Há muitos povos, mas não todos. Os humanos são numerosos, e as raças comuns do D&D 5e vivem misturadas. Human, Elf, Dwarf, Dragonborn, Gnome, Halfling, Half-Elf, Half-Orc, Tiefling dentre outras...
 
 ## Povos
 

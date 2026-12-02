@@ -41,3 +41,7 @@ _Pouco se sabe._
 
 
 { .block-language-dataview}
+
+## Dimensão
+
+O corpo principal de água mede aproximadamente 500 km de uma margem à outra. Esta é a referência da escala do [[notes/maps/Mapa de Thalexia\|Mapa de Thalexia]].

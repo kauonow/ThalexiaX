@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/npcs/globais/limiatrofes/salorin-tiessonor/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Limiatrofes/Limiatrofes]]","Gender":"Masculino","Race":"[[Elf]]","Age":"Muito idoso, até para um elfo","Class":"[[Wizard]]","Character-Role":"Mago e conselheiro do rei dos Limiatrofes","Location":"[[notes/locations/Pontos de Interesse/A Torre/A Torre]]","NoteIcon":"npc","Cover":"[[attachments/Salorin Tiessonor.png]]","Scope":"Global","Base":"npcs"}}
+{"dg-publish":true,"permalink":"/notes/npcs/globais/limiatrofes/salorin-tiessonor/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Limiatrofes/Limiatrofes]]","Gender":"Masculino","Race":"Elf","Age":"Muito idoso, até para um elfo","Class":"Wizard","Character-Role":"Mago e conselheiro do rei dos Limiatrofes","Location":"[[notes/locations/Pontos de Interesse/A Torre/A Torre]]","NoteIcon":"npc","Cover":"[[attachments/Salorin Tiessonor.png]]","Scope":"Global","Base":"npcs"}}
 ---
 
 
@@ -15,12 +15,12 @@
 > Home | [[notes/locations/Pontos de Interesse/A Torre/A Torre\|A Torre]] |
 > Group | [[notes/factions/Facções/Limiatrofes/Limiatrofes\|Limiatrofes]] |
 > Sex | Masculino |
-> Race | [[Elf\|Elf]] |
+> Race | Elf |
 > Age | Muito idoso, até para um elfo |
 > ###### Public Info
 > Type |  Stat |
 > ---|---|
-> Class | [[Wizard\|Wizard]] |
+> Class | Wizard |
 > Character Role | Mago e conselheiro do rei dos Limiatrofes |
 
 # Salorin Tiessonor

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/npcs/globais/bastionarcas/daniase-saven/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Bastionarcas/Subfacções/Tevanarcas (subfacção)/Tevanarcas (subfacção)]]","Gender":"Feminino","Race":"[[Dragonborn]]","Age":null,"Class":null,"Character-Role":"Conselheira dos Bastionarcas, mais ligada aos Tevanarcas","Location":"[[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel]]","NoteIcon":"npc","Cover":null,"Scope":"Global","Base":"npcs"}}
+{"dg-publish":true,"permalink":"/notes/npcs/globais/bastionarcas/daniase-saven/","dg-note-properties":{"AssociatedGroup":"[[notes/factions/Facções/Bastionarcas/Subfacções/Tevanarcas (subfacção)/Tevanarcas (subfacção)]]","Gender":"Feminino","Race":"Dragonborn","Age":null,"Class":null,"Character-Role":"Conselheira dos Bastionarcas, mais ligada aos Tevanarcas","Location":"[[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel]]","NoteIcon":"npc","Cover":null,"Scope":"Global","Base":"npcs"}}
 ---
 
 
@@ -15,7 +15,7 @@
 > Home | [[notes/locations/Regiões/Terrasen/Pontos de Interesse/Grande Muralha de Aurethel/Grande Muralha de Aurethel\|Grande Muralha de Aurethel]] |
 > Group | [[notes/factions/Facções/Bastionarcas/Subfacções/Tevanarcas (subfacção)/Tevanarcas (subfacção)\|Tevanarcas (subfacção)]] |
 > Sex | Feminino |
-> Race | [[Dragonborn\|Dragonborn]] |
+> Race | Dragonborn |
 > Age | `=this.age` |
 > ###### Public Info
 > Type |  Stat |

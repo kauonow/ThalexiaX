@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/maps/mapa-de-thalexia/","dg-note-properties":{"Name":"Mapa de Thalexia","Type":"Mapa","Base":"maps","map_height_y":1448,"map_width_x":2048,"scale_pixels":268,"scale_pixels_range":25,"mapCalc1":0.09328358208955223}}
+{"dg-publish":true,"permalink":"/notes/maps/mapa-de-thalexia/","dg-note-properties":{"Name":"Mapa de Thalexia","Type":"Mapa","Base":"maps","map_height_y":1448,"map_width_x":2048,"scale_pixels":520,"scale_pixels_range":500,"mapCalc1":0.9615384615384616}}
 ---
 
 
@@ -22,7 +22,7 @@ maxZoom: 1
 defaultZoom: -1
 zoomDelta: 0.5
 unit: km
-scale: 0.09328358208955223
+scale: 0.9615384615384616
 recenter: false
 darkmode: false
 marker:
@@ -60,7 +60,7 @@ marker:
   - mapa-cidade, 218, 1578, [[Abyss'ol]]
   - mapa-regiao, 208, 680, [[Senzui]]
   - mapa-cidade, 793, 1295, [[Estreito da Glória]]
-  - mapa-cidade, 525, 1192, [[Saruna]]
+  - mapa-cidade, 440, 965, [[Saruna]]
   - mapa-regiao, 1258, 1370, [[Terrasen]]
   - mapa-interesse, 1388, 1055, [[Grande Muralha de Aurethel]]
   - mapa-regiao, 333, 340, [[Lumina]]
@@ -130,3 +130,7 @@ marker:
 | [[notes/locations/Regiões/Lumina/Cidades/Garten/Pontos de Interesse/Sarut/Sarut\|Sarut]]                                                        | Ponto de Interesse | <ul><li>[[notes/factions/Facções/Limiatrofes/Subfacções/Sadidas (subfacção)/Sadidas (subfacção)\|Sadidas (subfacção)]]</li></ul>                                 |
 
 { .block-language-dataview}
+
+## Escala recalibrada
+
+**Nhalos: 500 km de uma margem à outra, contando apenas a água.** Medida de referência aproximada de 520 px no mapa de 2048 × 1448 (eixo oeste–leste do corpo principal, sem terra). Escala ≈ 0,962 km/px. Os marcadores não mudaram. Distâncias em linha reta são limites inferiores, não rotas navegáveis ou estradas.
