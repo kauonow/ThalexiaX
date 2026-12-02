@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/maps/mapa-de-thalexia/","dg-note-properties":{"Name":"Mapa de Thalexia","Type":"Mapa","Base":"maps","map_height_y":1448,"map_width_x":2048,"scale_pixels":520,"scale_pixels_range":500,"mapCalc1":0.9615384615384616}}
+{"dg-publish":true,"permalink":"/notes/maps/mapa-de-thalexia/","dg-note-properties":{"Name":"Mapa de Thalexia","Type":"Mapa","Base":"maps","map_height_y":1448,"map_width_x":2048,"scale_pixels":520,"scale_pixels_range":350,"mapCalc1":0.6730769230769231}}
 ---
 
 
@@ -22,7 +22,7 @@ maxZoom: 1
 defaultZoom: -1
 zoomDelta: 0.5
 unit: km
-scale: 0.9615384615384616
+scale: 0.6730769230769231
 recenter: false
 darkmode: false
 marker:
@@ -133,4 +133,4 @@ marker:
 
 ## Escala recalibrada
 
-**Nhalos: 500 km de uma margem à outra, contando apenas a água.** Medida de referência aproximada de 520 px no mapa de 2048 × 1448 (eixo oeste–leste do corpo principal, sem terra). Escala ≈ 0,962 km/px. Os marcadores não mudaram. Distâncias em linha reta são limites inferiores, não rotas navegáveis ou estradas.
+**Nhalos: 350 km de uma margem à outra, contando apenas a água.** Medida de referência aproximada de 520 px no mapa de 2048 × 1448 (eixo oeste–leste do corpo principal, sem terra). Escala ≈ 0,673 km/px. Os marcadores não mudaram. Distâncias em linha reta são limites inferiores, não rotas navegáveis ou estradas.
