@@ -86,3 +86,4 @@ Exige **treino na classe nova**, com a prova dela e o custo do nível novo.
 
 > [!tip] Dica
 > Guarde ouro e pense em quem poderia ensinar seu personagem. Os melhores mestres são raros, e quase sempre alguém que você já conhece ou com quem criou um vínculo.
+
